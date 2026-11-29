@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0907"
+secret: "nmm2dsr0"
+owner:
+  username: "taguko"
+  id: 335275001
+  accepted_at: "2026-11-29T08:28:30Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0907-ai_vs_human_palindrome"
+  branch: "main"
