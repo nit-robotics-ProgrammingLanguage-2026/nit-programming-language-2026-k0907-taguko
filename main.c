@@ -26,5 +26,29 @@ int main(void)
 int is_palindrome(char str[])
 {
     /* TODO: 大文字小文字同一視・英数字以外無視の回文判定 */
-    return 0;
+    int len = strlen(str);
+    int left = 0;
+    int right = len - 1;
+
+    while (left < right)
+    {
+        // 左側の文字を英数字に変換
+        while (left < right && !isalnum(str[left]))
+        {
+            left++;
+        }
+        // 右側の文字を英数字に変換
+        while (left < right && !isalnum(str[right]))
+        {
+            right--;
+        }
+        // 大文字小文字を同一視
+        if (tolower(str[left]) != tolower(str[right]))
+        {
+            return 0;
+        }
+        left++;
+        right--;
+    }
+    return 1;
 }
